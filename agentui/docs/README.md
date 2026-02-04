@@ -7,8 +7,9 @@ Welcome to the Agent UI documentation. This guide covers the architecture, integ
 1. [AgentOS Integration](./agentos-integration.md) - How Agent UI connects to the AgentOS backend
 2. [Streaming Architecture](./streaming-architecture.md) - How streaming responses are handled and displayed
 3. [Tool Calls](./tool-calls.md) - How tool calls are processed and rendered
-4. [Development Guide](./development.md) - How to set up and develop locally
-5. [Testing Guide](./testing.md) - How to test the application
+4. [Simple Agent Integration](./simple-agent-integration.md) - Create a simple page to call an agent
+5. [Development Guide](./development.md) - How to set up and develop locally
+6. [Testing Guide](./testing.md) - How to test the application
 
 ## Quick Start
 
